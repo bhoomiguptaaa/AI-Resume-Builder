@@ -1,6 +1,6 @@
 # 🚀 AI Resume Builder
 
-A modern full-stack AI-powered Resume Builder built with React, Node.js, MongoDB, and Tailwind CSS. Create professional ATS-friendly resumes with customizable templates, AI-assisted resume generation, resume uploads, public sharing, and PDF export.
+A modern full-stack AI-powered Resume Builder built with React, Node.js, MongoDB, and Tailwind CSS. Create professional ATS-friendly resumes with customizable templates, AI-assisted resume generation, resume uploads, public sharing and PDF export.
 
 ---
 
