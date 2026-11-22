@@ -60,7 +60,7 @@ Resume-Builder/
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/pranavoswal007/AI_Resume_Builder.git
+git clone https://github.com/bhoomiguptaaa/AI_Resume_Builder.git
 cd AI_Resume_Builder
 ```
 
